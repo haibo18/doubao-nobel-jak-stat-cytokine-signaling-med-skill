@@ -1,0 +1,8 @@
+[package]
+name = "doubao-nobel-jak-stat-cytokine-signaling-med-skill"
+version = "0.1.0"
+lean_version = "leanprover/lean4:v4.37.0-rc1"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
